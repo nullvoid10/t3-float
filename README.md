@@ -5,7 +5,7 @@ Unofficial, not made by the T3 Code team.
 
 ![Preview](docs/preview.png)
 
-[Watch the demo](docs/demo.mp4) (30 seconds, no sound)
+https://github.com/user-attachments/assets/779f9610-bc8e-467e-974b-0e1c69a60aad
 
 - The tab counts threads that need you, failed, are working, or are done.
 - Click it for the full list. Click a thread to open it in T3 Code.
